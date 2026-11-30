@@ -15,7 +15,10 @@ Note: "Title:" and "Description:" do not actually appear
   <NEWLINE>
   <footer>
   <NEWLINE>
+  ---
+  <NEWLINE>
   <dependencies>
+  <AI disclosure>
 ```
 
 `<type>` is:
@@ -61,6 +64,8 @@ For instance, it could be
 
 `<dependencies>` if this PR depends on others, they should be listed 
 in checkbox format, i.e., `- [ ] depends on: #XXXX`
+
+`<AI disclosure>: if AI was used to produce this PR, the description should say so and specify how.
 
 ## Examples
 
