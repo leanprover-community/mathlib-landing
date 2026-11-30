@@ -4,6 +4,8 @@ Your PR title and description provide useful context to reviewers. Once a PR is 
 
 ## General comments
 
+The PR description must be essentially human-written (see [our AI policy](contribute/index.html#use-of-ai) for details).
+
 PR descriptions should provide a concise summary of the important changes (particularly so for large or complex PRs). There is no need to repeat every detail, that's what the diff is for.
 However, more important is to explain the reasoning *behind* a change. (This can require explaining the change itself.)
 This includes describing the motivation for it and elaborating on design decisions or trade-offs made.
