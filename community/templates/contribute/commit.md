@@ -4,9 +4,11 @@ Your PR title and description provide useful context to reviewers. Once a PR is 
 
 ## General comments
 
-The main purpose of a PR description is to explain the reasoning *behind* a change. The diff will show *what* changed; there is no need to repeat this is great detail. (In can be useful to provide a summary of changes, particularly for large PRs.) What is much more useful is to provide motivation for a particular change, design decisions or trade-offs made, etc.
+PR descriptions should provide a concise summary of the important changes (particularly so for large or complex PRs). There is no need to repeat every detail, that's what the diff is for.
+However, more important is to explain the reasoning *behind* a change. (This can require explaining the change itself.)
+This includes describing the motivation for it and elaborating on design decisions or trade-offs made.
 
-Write for a reasonably expert mathlib contributor (not for bots): minimise noise or excessive waffling (such as "testing plan" sections).
+Write for a reasonably expert mathlib contributor (not for a bot): minimise noise or excessive verbosity (such as "testing plan" sections).
 
 ## Specific format
 
