@@ -65,6 +65,9 @@ Using artificial intelligence tools to generate code is becoming more and more c
 Please do not use an LLM when writing comments on Zulip. Don't worry if English is not your native language: this is true for most users; as long as you can be understood, you will be fine. Building community involves human connection; using an LLM to write for you removes this human element. Messages and comments that appear LLM-generated will be deleted, and can lead to suspension.
 This guideline includes GitHub repositories such as [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4). The other repositories in the leanprover-community GitHub organization may have their own rules on LLM use, but we strongly recommend that any LLM-generated text is clearly marked as such, ideally with a 🤖 emoji appearing before any LLM-generated text.
 
+PR descriptions are meant for human contributors and experts to read, and must also be human-written.
+As a temporary exception, it is allowed to use AI for a section of the PR description that is purely mechnical and trivial (i.e., there is a unique way to do it correctly) --- for example, a list of lemmas renamed in a PR.
+
 Mathlib intentionally has very high standards (on generality, integration with the remaining library and maintainability, including code style). As of mid-2026, code written by an AI without the supervision of a Lean subject expert fails to meet that bar by a large margin. Members of the review team will summarily close without comment any low quality PR produced using LLMs, especially if the author has made little effort to directly engage in the community in a discussion about its merits before opening the PR.
 If we notice that you open several PRs without putting in this learning effort or without adhering to our community ethical standards, we will suspend (or permanently ban) you both from opening new PRs and from the Zulip chat.
 
