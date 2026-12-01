@@ -18,6 +18,7 @@ Note: "Title:" and "Description:" do not actually appear
   ---
   <NEWLINE>
   <dependencies>
+  <details>
   <AI disclosure>
 ```
 
@@ -64,6 +65,8 @@ For instance, it could be
 
 `<dependencies>` if this PR depends on others, they should be listed 
 in checkbox format, i.e., `- [ ] depends on: #XXXX`
+
+<details> Can be any further information for reviewers, such as design questions deserving further scrutiny, or broader context that does not belong into a commit message.
 
 `<AI disclosure>: if AI was used to produce this PR, the description should say so and specify how.
 
