@@ -1,8 +1,18 @@
 # Pull request title and description conventions
 
-We are using the following convention for writing pull request titles and descriptions.
+Your PR title and description provide useful context to reviewers. Once a PR is merged, they determine its commit message, and this way help future users understand how mathlib is changed. To make the best use of them, we follow the following conventions.
 
-## Format
+## General comments
+
+PR descriptions should provide a concise summary of the important changes (particularly so for large or complex PRs). There is no need to repeat every detail, that's what the diff is for.
+However, more important is to explain the reasoning *behind* a change. (This can require explaining the change itself.)
+This includes describing the motivation for it and elaborating on design decisions or trade-offs made.
+
+Write for a reasonably expert mathlib contributor (not for a bot): minimise noise or excessive verbosity (such as "testing plan" sections).
+
+## Specific format
+
+Please format your PR description in line with the following format.
 
 The PR title will become the first line of the commit message. It should have the following format:
 
