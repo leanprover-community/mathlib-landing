@@ -47,8 +47,8 @@ will indicate a 100 character limit.
 Proofs, definitions, and other commands should be kept short: splitting one long proof into
 several shorter ones improves compilation time and often also makes it easier to re-use code
 elsewhere. Rather than splitting proofs arbitrarily, try to find natural splitting points, so that
-the individual steps are reasonably self-contained statements. A hard limit of 200 non-comment 
-lines is enforced by a linter, but the ideal length is considerably shorter still, and PR 
+the individual steps are reasonably self-contained statements. A hard limit of 200 non-comment
+lines is enforced by a linter, but the ideal length is considerably shorter still, and PR
 reviewers will probably raise questions about any proofs of more than 30 lines or so.
 
 (Note that comments do not count towards line-length limits, and if you have a long proof that
@@ -414,7 +414,7 @@ instance instOrderBot : OrderBot ℕ where
 
 ### Numeric projections
 
-Most mathematical structures are implemented using lean's [`structure`s](https://lean-lang.org/doc/reference/latest/find/?domain=Verso.Genre.Manual.section&name=structures) (or `class`es, to which analogous rules apply). Examples of such `structure`s are [`Iff`](https://leanprover-community.github.io/mathlib4_docs/Init/Core.html#Iff), [`And`](https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#And), [`Prod`](https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Prod) but also deeper mathematically concepts like [`Group`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#Group) or [`Homeomorphism`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Homeomorph/Defs.html#Homeomorph). 
+Most mathematical structures are implemented using lean's [`structure`s](https://lean-lang.org/doc/reference/latest/find/?domain=Verso.Genre.Manual.section&name=structures) (or `class`es, to which analogous rules apply). Examples of such `structure`s are [`Iff`](https://leanprover-community.github.io/mathlib4_docs/Init/Core.html#Iff), [`And`](https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#And), [`Prod`](https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Prod) but also deeper mathematically concepts like [`Group`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#Group) or [`Homeomorphism`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Homeomorph/Defs.html#Homeomorph).
 
 A peculiar feature of `structure`s is that their terms are tuples whose components are themselves terms of more elementary types. Therefore, each `structure` comes with projections to those more elementary types, that are the functions yielding the components of every term of the `structure`. For example, given two types `α` and `β`, their product `Prod α β`, denoted `α × β`, is the type whose terms are pairs `{fst := a, snd := b}` for `a : α` and `b : β`: here `Prod.fst` and `Prod.snd` are the names of the two fields of the structure `Prod` and the corresponding projections are
 ```lean
@@ -490,6 +490,21 @@ even if Lean doesn't need this information.
 example : ∀ α : Type, ∀ x : α, ∃ y : α, y = x :=
   fun (α : Type) (x : α) ↦ Exists.intro x rfl
 ```
+
+### Instance arguments
+
+Instance arguments should generally be left unnamed:
+```lean
+-- Preferred
+theorem mul_inv_cancel_left' [Group G] (a b : G) : a * (a⁻¹ * b) = b := by simp
+
+-- Avoid
+theorem mul_inv_cancel_left' [hG : Group G] (a b : G) : a * (a⁻¹ * b) = b := by simp
+```
+Typeclass inference finds instance arguments without needing their names.
+If a proof needs to refer to an instance explicitly,
+use `‹Group G›` or `inferInstance` rather than naming it.
+Only name an instance argument when the name is actually needed.
 
 ### Anonymous functions
 
