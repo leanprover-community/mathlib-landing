@@ -20,7 +20,7 @@ Whilst there is currently no formal description of exactly what mathlib's remit 
 can ask about your proposed contribution.
 
 * Is the material typically taught or studied in a mathematics department? Would it naturally be part 
-of an undergradute or graduate mathematics course, or research level mathematics study group? If not, then the material 
+of an undergraduate or graduate mathematics course, or research level mathematics study group? If not, then the material 
 may not be in scope for `mathlib`.
 
 * Is the topic of the material contained within the 
