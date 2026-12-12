@@ -646,7 +646,7 @@ class Project:
     stars: int | None
     url: str
 
-with (DATA/'downstream_repos.yaml').open('r', encoding='utf-8') as h_file:
+with (DATA/'downstream_repos.yml').open('r', encoding='utf-8') as h_file:
     downstream_repos = yaml.safe_load(h_file)
 
 
