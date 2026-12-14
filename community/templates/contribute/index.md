@@ -54,7 +54,7 @@ and it may take time for mathlib contributions to be reviewed and merged.
 ### Style changes
 
 `mathlib` has a [style guide](style.html) and PRs fixing style violations documented in this guide are welcome.
-We also accept PRs with stylistic-only changes if there is code for applying this change automatically, and/or a linter that rejects the old version.
+We also accept PRs with stylistic-only changes if there is code for applying or checking this change automatically, and/or a linter that rejects the old version.
 Making style improvements in passing while editing the same file for a meaningful change is also fine.
 A PR which makes changes only pertaining to style but which is not fixing violations to previously agreed upon style may be closed in order to conserve Mathlib's scarce review capacity. We invite authors to instead discuss the proposed change on Zulip and, when significant consensus among reviewers is reached, to open a PR to the style guide.
 
