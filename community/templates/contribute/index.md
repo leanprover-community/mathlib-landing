@@ -67,7 +67,7 @@ This guideline includes GitHub repositories such as [leanprover-community/mathli
 
 PR descriptions are meant for human contributors and experts to read, and must also be human-written.
 As a temporary exception, it is allowed to use AI for a section of the PR description that is purely mechnical and trivial (i.e., there is a unique way to do it correctly) --- for example, a list of lemmas renamed in a PR.
-Any other AI-written parts must be put below the `---` (see [this document](commit.md#specific-format) for details) and hidden by default (e.g., in a `details` element).
+Any other AI-written parts must be put below the `---` (see [this document](commit.html#specific-format) for details) and hidden by default (e.g., in a `details` element).
 
 Similarly, issues must be human-written. If you include AI-generated content, you must hide it by default (e.g. in a `details` element); the human-written part must be understandable on its own.
 
