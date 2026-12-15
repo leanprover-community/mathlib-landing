@@ -74,6 +74,8 @@ Any other AI-written parts must be put below the `---` (see [this document](comm
 
 Similarly, issues must be human-written. If you include AI-generated content, you must hide it by default (e.g. in a `details` element); the human-written part must be understandable on its own.
 
+If you spam this repository with agent-generated issues or pull requests, we will block you from contributing to this repository.
+
 Mathlib intentionally has very high standards (on generality, integration with the remaining library and maintainability, including code style). As of mid-2026, code written by an AI without the supervision of a Lean subject expert fails to meet that bar by a large margin. Members of the review team will summarily close without comment any low quality PR produced using LLMs, especially if the author has made little effort to directly engage in the community in a discussion about its merits before opening the PR.
 If we notice that you open several PRs without putting in this learning effort or without adhering to our community ethical standards, we will suspend (or permanently ban) you both from opening new PRs and from the Zulip chat.
 
