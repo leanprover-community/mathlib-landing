@@ -111,7 +111,7 @@ Do not move (these are just redirects)
 
 - [x] `papers.html`
 - [x] `cite.html`
-- [ ] `lean_projects.html`
+- [x] `lean_projects.html` - focused on active projects using Mathlib
 
 ## Site files
 
