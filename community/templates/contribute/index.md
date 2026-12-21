@@ -12,40 +12,40 @@ This page explains what and why to contribute to mathlib, covering:
 
 Small fixes (for example fixes in docstrings) and single-lemma additions in already-existing theories
 are almost always welcome as contributions to mathlib. Longer PRs which extend existing theories are also almost
-always welcome. 
+always welcome.
 
-But what about adding completely new theories to `mathlib`? Here, things can be more nuanced. The first question 
-you will need to consider is whether the material you want to contribute is a good fit for `mathlib`. 
-Whilst there is currently no formal description of exactly what mathlib's remit is, here are some questions which you 
+But what about adding completely new theories to `mathlib`? Here, things can be more nuanced. The first question
+you will need to consider is whether the material you want to contribute is a good fit for `mathlib`.
+Whilst there is currently no formal description of exactly what mathlib's remit is, here are some questions which you
 can ask about your proposed contribution.
 
-* Is the material typically taught or studied in a mathematics department? Would it naturally be part 
-of an undergradute or graduate mathematics course, or research level mathematics study group? If not, then the material 
+* Is the material typically taught or studied in a mathematics department? Would it naturally be part
+of an undergraduate or graduate mathematics course, or research level mathematics study group? If not, then the material
 may not be in scope for `mathlib`.
 
-* Is the topic of the material contained within the 
-[mathematical interests of the `mathlib` maintainers](https://github.com/leanprover-community/mathlib4?tab=readme-ov-file#maintainers)? 
-If not, then the maintainers might find your code hard to maintain as lean and `mathlib` evolve over time, 
+* Is the topic of the material contained within the
+[mathematical interests of the `mathlib` maintainers](https://github.com/leanprover-community/mathlib4?tab=readme-ov-file#maintainers)?
+If not, then the maintainers might find your code hard to maintain as lean and `mathlib` evolve over time,
 which again may make it not a good fit for `mathlib`.
 
-In particular the remit of mathlib should *not* be thought of as "all of mathematics and related areas". 
+In particular the remit of mathlib should *not* be thought of as "all of mathematics and related areas".
 As the number of open PRs increases, the maintainers will sometimes need to make some hard decisions.
 
 If you are not sure about whether your proposed topic is a good fit for mathlib, then please feel
 free to open a discussion in the [`#mathlib` channel](https://leanprover.zulipchat.com/#narrow/channel/287929-mathlib4/) on the Lean Zulip.
 
-An issue related to the fact that the expertise of the maintainers may not cover all of mathematics: 
-you may want to think about *who* is going to review your potential PR. Contributors are encouraged 
+An issue related to the fact that the expertise of the maintainers may not cover all of mathematics:
+you may want to think about *who* is going to review your potential PR. Contributors are encouraged
 to seek out reviewers for their PRs. A PR reviewer does *not* have to be a maintainer! This seems
-to be a common misconception by the community. Reviews of PRs, especially from new reviewers, 
+to be a common misconception by the community. Reviews of PRs, especially from new reviewers,
 are essentially always welcome.
 (To find useful pull requests to review, [mathlib's review queue](https://leanprover-community.github.io/queueboard/review_dashboard.html) is a good starting point.)
 
-Please also consider the possibility of creating a standalone repository, and adding `mathlib` as a dependency. 
-There are many Lean repositories on github, indexed by [reservoir](https://reservoir.lean-lang.org). 
+Please also consider the possibility of creating a standalone repository, and adding `mathlib` as a dependency.
+There are many Lean repositories on github, indexed by [reservoir](https://reservoir.lean-lang.org).
 And [here](https://reservoir.lean-lang.org/@leanprover-community/mathlib/dependents) are those projects
 which have `mathlib` has a dependency. The solution of having a new project which depends on
-`mathlib` is a particularly good fit for projects in areas which do not align with the 
+`mathlib` is a particularly good fit for projects in areas which do not align with the
 expertise of the mathlib maintainers. One example of such a repository is the [combinatorial game
 theory repository](https://github.com/vihdzp/combinatorial-games). This solution is also a good fit
 for projects which would like to move quickly; at the time of writing (mid 2026), mathlib has over 2600 open PRs
@@ -53,10 +53,13 @@ and it may take time for mathlib contributions to be reviewed and merged.
 
 ### Style changes
 
-`mathlib` has a [style guide](style.html) and PRs fixing
-style violations documented in this guide are welcome. Other stylistic PRs that don't have explicit
-approval by the authors of the affected files may be closed. We invite authors to instead discuss the proposed
-change on Zulip and, when significant consensus among reviewers is reached, to open a PR to the style guide.
+`mathlib` has a [style guide](style.html) and PRs fixing style violations documented in this guide are welcome.
+We also accept PRs with stylistic-only changes if there is code for applying or checking this change automatically, and/or a linter that rejects the old version.
+Making style improvements in passing while editing the same file for a meaningful change is also fine.
+A PR which makes changes only pertaining to style but which is not fixing violations to previously agreed upon style may be closed in order to conserve Mathlib's scarce review capacity. We invite authors to instead discuss the proposed change on Zulip and, when significant consensus among reviewers is reached, to open a PR to the style guide.
+
+PRs that "golf" proofs by using a more powerful tactic or similar are welcome, but reviewing them has to be balanced with reviewing feature contributions, major refactorings, etc.
+
 
 ## Use of AI
 
@@ -64,6 +67,12 @@ Using artificial intelligence tools to generate code is becoming more and more c
 
 Please do not use an LLM when writing comments on Zulip. Don't worry if English is not your native language: this is true for most users; as long as you can be understood, you will be fine. Building community involves human connection; using an LLM to write for you removes this human element. Messages and comments that appear LLM-generated will be deleted, and can lead to suspension.
 This guideline includes GitHub repositories such as [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4). The other repositories in the leanprover-community GitHub organization may have their own rules on LLM use, but we strongly recommend that any LLM-generated text is clearly marked as such, ideally with a 🤖 emoji appearing before any LLM-generated text.
+
+PR descriptions are meant for human contributors and experts to read, and must also be human-written.
+As a temporary exception, it is allowed to use AI for a section of the PR description that is purely mechnical and trivial (i.e., there is a unique way to do it correctly) --- for example, a list of lemmas renamed in a PR.
+Any other AI-written parts must be put below the `---` (see [this document](commit.html#specific-format) for details) and hidden by default (e.g., in a `details` element).
+
+Similarly, issues must be human-written. If you include AI-generated content, you must hide it by default (e.g. in a `details` element); the human-written part must be understandable on its own.
 
 Mathlib intentionally has very high standards (on generality, integration with the remaining library and maintainability, including code style). As of mid-2026, code written by an AI without the supervision of a Lean subject expert fails to meet that bar by a large margin. Members of the review team will summarily close without comment any low quality PR produced using LLMs, especially if the author has made little effort to directly engage in the community in a discussion about its merits before opening the PR.
 If we notice that you open several PRs without putting in this learning effort or without adhering to our community ethical standards, we will suspend (or permanently ban) you both from opening new PRs and from the Zulip chat.
