@@ -1,5 +1,5 @@
 # This file contains basic information about significant downstream repositories.
-# It is used to build the "Projects using Mathlib" dashboard, and by Mathlib scripts.
+# It is used to build the "Projects using Mathlib" dashboard.
 #
 # Optional fields:
 #   path: subdirectory containing the Lean project (if not at repository root)
