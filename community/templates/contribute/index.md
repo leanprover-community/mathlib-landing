@@ -66,13 +66,13 @@ PRs that "golf" proofs by using a more powerful tactic or similar are welcome, b
 Using artificial intelligence tools to generate code is becoming more and more common. While this can be practical, their use also poses ethical, ecological, legal and social concerns. We recognise that there are strong differences in opinion on this topic. That said, while individual action alone will not address these concerns, we ask you to consider the effects of your AI use. When reviewing PRs, we are particularly concerned that the pedagogical value of the reviewers work is wasted if there is not a human contributor actively learning.
 
 Please do not use an LLM when writing comments on Zulip. Don't worry if English is not your native language: this is true for most users; as long as you can be understood, you will be fine. Building community involves human connection; using an LLM to write for you removes this human element. Messages and comments that appear LLM-generated will be deleted, and can lead to suspension.
-This guideline includes GitHub repositories such as [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4). The other repositories in the leanprover-community GitHub organization may have their own rules on LLM use, but we strongly recommend that any LLM-generated text is clearly marked as such, ideally with a 🤖 emoji appearing before any LLM-generated text.
+This guideline includes [the mathlib Github repository](https://github.com/leanprover-community/mathlib4) and adjacent ones.
+If you must include LLM-generated text, it must be in a spoiler tag (Zulip) or `details` element (Github), and be clearly marked as such (e.g. with the 🤖 emoji).
 
 PR descriptions are meant for human contributors and experts to read, and must also be human-written.
 As a temporary exception, it is allowed to use AI for a section of the PR description that is purely mechnical and trivial (i.e., there is a unique way to do it correctly) --- for example, a list of lemmas renamed in a PR.
-Any other AI-written parts must be put below the `---` (see [this document](commit.html#specific-format) for details) and hidden by default (e.g., in a `details` element).
-
-Similarly, issues must be human-written. If you include AI-generated content, you must hide it by default (e.g. in a `details` element); the human-written part must be understandable on its own.
+Any other AI-written parts must be put below the `---` (see [this document](commit.html#specific-format) for details) and hidden by default.
+Similarly, issues must be human-written. If you include AI-generated content, you must hide it by default; the human-written part must be understandable on its own.
 
 If you spam this repository with agent-generated issues or pull requests, we will block you from contributing to this repository.
 
